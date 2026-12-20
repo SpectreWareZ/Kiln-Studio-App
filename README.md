@@ -8,8 +8,8 @@ Public download repository for the KILN Studio Android app. The app source code 
 - Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Kiln-Studio.apk`.
 
 APK details:
-- Package: `com.forma.app`
-- Version: `2.0.0` (versionCode `2`)
+- Package: `com.kiln.studio`
+- Version: `2.1.0` (versionCode `3`)
 - Min Android: 7.0 (API 24)
 - Signing certificate: `CN=FORMA Build`
 
