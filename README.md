@@ -1,11 +1,11 @@
-# FORMA Studio — App Download
+# FORGE Studio — App Download
 
-Public download repository for the FORMA Studio Android app. The app source code is kept in a separate **private** repository; this repository only publishes the installable APK.
+Public download repository for the FORGE Studio Android app. The app source code is kept in a separate **private** repository; this repository only publishes the installable APK.
 
 ## Download & install
 
-- **[Forma-Studio.apk](Forma-Studio.apk)**
-- Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Forma-Studio.apk`.
+- **[Forge-Studio.apk](Forge-Studio.apk)**
+- Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Forge-Studio.apk`.
 
 APK details:
 - Package: `com.forma.app`
