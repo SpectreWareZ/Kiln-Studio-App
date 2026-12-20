@@ -1,11 +1,11 @@
-# FORGE Studio — App Download
+# KILN Studio — App Download
 
-Public download repository for the FORGE Studio Android app. The app source code is kept in a separate **private** repository; this repository only publishes the installable APK.
+Public download repository for the KILN Studio Android app. The app source code is kept in a separate **private** repository; this repository only publishes the installable APK.
 
 ## Download & install
 
-- **[Forge-Studio.apk](Forge-Studio.apk)**
-- Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Forge-Studio.apk`.
+- **[Kiln-Studio.apk](Kiln-Studio.apk)**
+- Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Kiln-Studio.apk`.
 
 APK details:
 - Package: `com.forma.app`
