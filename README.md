@@ -64,3 +64,9 @@ code and result/logs for every action.
 
 Anonymous AI Horde requests now use `max_length: 512`, the free-tier output ceiling, so the default
 no-key chat no longer fails with `403 KUDOS` for requests over 512 tokens.
+
+### AI panel
+
+AI Chat is no longer in the menu. Use the labeled **AI** button in the top bar to open a persistent
+non-modal side panel; it stays open while you edit the scene, remembers whether it was open, and
+focuses the input so you can type immediately.
