@@ -9,7 +9,7 @@ Public download repository for the KILN Studio Android app. The app source code 
 
 APK details:
 - Package: `com.forma.app`
-- Version: `1.0` (versionCode `1`)
+- Version: `2.0.0` (versionCode `2`)
 - Min Android: 7.0 (API 24)
 - Signing certificate: `CN=FORMA Build`
 
