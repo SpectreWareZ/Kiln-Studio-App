@@ -77,3 +77,10 @@ The AI assistant is now a professional docked/resizable KILN AI panel: purple-to
 selector, status indicator, minimize/close, copy response, stop generation, clear conversation,
 image attachment, six quick actions, live activity and a "What AI did" action log. Complex scene changes
 show a review/preview card with Apply/Cancel before they run.
+
+## Own MCP server endpoint
+
+Connectors now has an **Own MCP server** field. It accepts an HTTPS URL (for example a Deno Deploy
+deployment of the KILN Studio MCP server) and uses that same server for both scene relay and MCP
+tools. A live endpoint needs a dynamic host (Deno Deploy/Cloudflare/Supabase); GitHub Pages alone is
+static and cannot run the MCP server.
