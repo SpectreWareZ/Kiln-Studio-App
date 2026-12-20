@@ -9,7 +9,7 @@ Public download repository for the KILN Studio Android app. The app source code 
 
 APK details:
 - Package: `com.kiln.studio`
-- Version: `0.2.0` (versionCode `2`)
+- Version: `0.3.0` (versionCode `3`)
 - Min Android: 7.0 (API 24)
 - Signing certificate: `CN=FORMA Build`
 
@@ -26,3 +26,9 @@ Install: allow "Install unknown apps" for the browser/file manager if Android as
 
 - This repository contains **no source code**.
 - Source access is restricted to the repository owner.
+
+## In-app updates
+
+KILN Studio checks the public GitHub release feed on launch. When a newer release exists it shows the
+release notes and an Update button; the app downloads the APK and opens Android's installer directly.
+Android still requires the final Install tap and may ask once to allow installing unknown apps.
