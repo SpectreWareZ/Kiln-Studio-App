@@ -53,3 +53,9 @@ AI Settings now has **OpenCode account — login (no API key)**. Press **Login w
 an OpenCode device code, complete sign-in in the browser, and the app stores the OpenCode OAuth
 tokens. It then uses the OpenCode Zen endpoint without asking for an API key. The app also includes a
 native HTTP bridge so OpenCode's CORS-restricted endpoints and login work inside the WebView.
+
+### AI chat UX
+
+The AI chat has quick-action buttons (red block, simple house, scene info), a live activity line while
+the AI is thinking/running a scene action, and a "What AI did" expandable step list showing the exact
+code and result/logs for every action.
