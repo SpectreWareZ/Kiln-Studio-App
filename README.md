@@ -46,3 +46,10 @@ AI Settings now includes **OpenCode Zen** in the provider dropdown. Press **Logi
 to open `https://opencode.ai/auth`, sign in, create/copy an API key, paste it into the API key field
 and Save. The app uses `https://opencode.ai/zen/v1/chat/completions` with model `big-pickle` by
 default; you can choose another OpenCode Zen model.
+
+### OpenCode account login (no API key)
+
+AI Settings now has **OpenCode account — login (no API key)**. Press **Login with OpenCode** to get
+an OpenCode device code, complete sign-in in the browser, and the app stores the OpenCode OAuth
+tokens. It then uses the OpenCode Zen endpoint without asking for an API key. The app also includes a
+native HTTP bridge so OpenCode's CORS-restricted endpoints and login work inside the WebView.
