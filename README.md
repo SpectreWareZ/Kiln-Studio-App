@@ -70,3 +70,10 @@ no-key chat no longer fails with `403 KUDOS` for requests over 512 tokens.
 AI Chat is no longer in the menu. Use the labeled **AI** button in the top bar to open a persistent
 non-modal side panel; it stays open while you edit the scene, remembers whether it was open, and
 focuses the input so you can type immediately.
+
+### Premium AI assistant panel
+
+The AI assistant is now a professional docked/resizable KILN AI panel: purple-to-cyan accents, model
+selector, status indicator, minimize/close, copy response, stop generation, clear conversation,
+image attachment, six quick actions, live activity and a "What AI did" action log. Complex scene changes
+show a review/preview card with Apply/Cancel before they run.
