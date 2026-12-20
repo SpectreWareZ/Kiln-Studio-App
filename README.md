@@ -39,3 +39,10 @@ The app now has an AI button in the top bar and **More → AI Chat**. It chats d
 AI Horde endpoint by default (no API key, anonymous queue), and can execute one scene action per
 message via the in-app `run_code` API. AI Settings lets you switch to an OpenAI-compatible endpoint
 (Pollinations/OpenRouter/custom URL + key).
+
+### OpenCode Zen provider
+
+AI Settings now includes **OpenCode Zen** in the provider dropdown. Press **Login with OpenCode**
+to open `https://opencode.ai/auth`, sign in, create/copy an API key, paste it into the API key field
+and Save. The app uses `https://opencode.ai/zen/v1/chat/completions` with model `big-pickle` by
+default; you can choose another OpenCode Zen model.
