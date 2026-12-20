@@ -59,3 +59,8 @@ native HTTP bridge so OpenCode's CORS-restricted endpoints and login work inside
 The AI chat has quick-action buttons (red block, simple house, scene info), a live activity line while
 the AI is thinking/running a scene action, and a "What AI did" expandable step list showing the exact
 code and result/logs for every action.
+
+### Free AI Horde token cap
+
+Anonymous AI Horde requests now use `max_length: 512`, the free-tier output ceiling, so the default
+no-key chat no longer fails with `403 KUDOS` for requests over 512 tokens.
