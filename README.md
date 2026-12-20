@@ -9,7 +9,7 @@ Public download repository for the KILN Studio Android app. The app source code 
 
 APK details:
 - Package: `com.kiln.studio`
-- Version: `0.3.1` (versionCode `5`)
+- Version: `0.4.0` (versionCode `6`)
 - Min Android: 7.0 (API 24)
 - Signing certificate: `CN=FORMA Build`
 
@@ -32,3 +32,10 @@ Install: allow "Install unknown apps" for the browser/file manager if Android as
 KILN Studio checks the public GitHub release feed on launch. When a newer release exists it shows the
 release notes and an Update button; the app downloads the APK and opens Android's installer directly.
 Android still requires the final Install tap and may ask once to allow installing unknown apps.
+
+## Built-in AI Chat
+
+The app now has an AI button in the top bar and **More → AI Chat**. It chats directly with a free
+AI Horde endpoint by default (no API key, anonymous queue), and can execute one scene action per
+message via the in-app `run_code` API. AI Settings lets you switch to an OpenAI-compatible endpoint
+(Pollinations/OpenRouter/custom URL + key).
