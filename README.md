@@ -114,3 +114,8 @@ Desktop-style shortcuts (mobile touch controls remain unchanged):
 - `Ctrl+Z` / `Ctrl+Shift+Z` undo / redo
 - `1` / `3` / `7` front / side / top view
 - `F` / `Home` focus selected, `H` hide, `F1` shortcut list
+
+### Blender-style part context menu
+
+Right-click a part (or long-press on touch) to open a compact context menu for the selected part:
+Duplicate, Delete, Material, Focus, Drop to ground, Mirror X/Z, Add joint, Hide and Lock.
