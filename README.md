@@ -103,19 +103,12 @@ selection through the scene and exposes editor undo/redo to the MCP queue.
 
 Export tools added: `export_model` and `export_rbxm` (app downloads the file to Downloads).
 
-## Blender-style controls on mobile
+## Blender-style tool window on mobile
 
-The top bar now has a **Command Search** button, also bound to **F3 / Ctrl+K** on a hardware keyboard. It searches every KILN action: add shapes, mesh tools, render mode, export/import, view presets, undo/redo, rig editor, shortcuts and more.
+The top bar has a **Command Search** button that opens a touch-friendly window listing all KILN
+tools and panels: shapes, mesh tools, PBR, material, paint, rig, render, screenshot, export/import,
+view presets, undo/redo, theme, connectors and AI Chat. Search and tap — no keyboard shortcuts.
 
-Desktop-style shortcuts (mobile touch controls remain unchanged):
-- `F3` / `Ctrl+K` — command search
-- `G` move, `R` rotate, `Shift+S` size
-- `X` / `Delete` delete, `Shift+D` duplicate
-- `Ctrl+Z` / `Ctrl+Shift+Z` undo / redo
-- `1` / `3` / `7` front / side / top view
-- `F` / `Home` focus selected, `H` hide, `F1` shortcut list
-
-### Blender-style part context menu
-
-Right-click a part (or long-press on touch) to open a compact context menu for the selected part:
-Duplicate, Delete, Material, Focus, Drop to ground, Mirror X/Z, Add joint, Hide and Lock.
+Right-click a part or long-press on touch to open the part context menu: Duplicate, Delete,
+Material, Focus, Drop to ground, Mirror X/Z, Add joint, Hide and Lock. The touch dock
+(Select/Move/Rotate/Size/Add/Paint/Copy/Delete) stays available.
