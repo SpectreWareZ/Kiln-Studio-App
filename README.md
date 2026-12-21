@@ -118,3 +118,10 @@ Material, Focus, Drop to ground, Mirror X/Z, Add joint, Hide and Lock. The touch
 Pressing New resets the scene, joints, selection, RIG, animations, render mode, undo history and
 last-session autosave. It also pushes an empty scene immediately to MCP and temporarily ignores
 incoming MCP scene versions, so an old AI-edited scene cannot pull itself back in.
+
+### Performance mode for large scenes
+
+Performance mode activates automatically at 200+ parts, or manually from Command Search →
+Performance mode. It lowers the WebGL pixel ratio to 1, disables shadows/PBR environment, skips
+particle/spawn effects, throttles panel/history/MCP updates, and skips unchanged part updates.
+Use the same command to force it on or off.
