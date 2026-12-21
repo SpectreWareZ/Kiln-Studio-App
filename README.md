@@ -82,5 +82,15 @@ show a review/preview card with Apply/Cancel before they run.
 
 Connectors now has an **Own MCP server** field. It accepts an HTTPS URL (for example a Deno Deploy
 deployment of the KILN Studio MCP server) and uses that same server for both scene relay and MCP
-tools. A live endpoint needs a dynamic host (Deno Deploy/Cloudflare/Supabase); GitHub Pages alone is
-static and cannot run the MCP server.
+tools. The live endpoint is the Cloudflare Workers deployment above.
+
+## Live MCP endpoint
+
+The app now defaults to the KILN-owned MCP server:
+
+- Endpoint: `https://kiln-studio-mcp.projectxz.workers.dev/?key=<key>`
+- Health: https://kiln-studio-mcp.projectxz.workers.dev/health
+- Source: https://github.com/SpectreWareZ/Kiln-Studio-MCP
+- 61 tools, Cloudflare Workers + D1
+
+Connectors -> Own MCP server remains available for a custom endpoint.
