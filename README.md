@@ -144,3 +144,9 @@ are Rust; the UI, Three.js renderer and remaining logic are still the existing W
 The Rust WASM core now also computes `worldVerts` (Euler XYZ rotation, scale, translation) used by
 export and mesh tools, via `KilnRustWorldVerts`. It matches the JS result within floating-point
 tolerance and falls back to JS when WASM is unavailable.
+
+### Rust animation sampling
+
+The Rust WASM core now evaluates rig animation keyframes (`sample`): quaternion slerp, linear/smooth/
+constant easing, and Euler XYZ conversion. It falls back to JS if WASM is unavailable and matches
+the JS result within floating-point tolerance.
