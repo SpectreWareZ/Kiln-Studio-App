@@ -112,3 +112,9 @@ view presets, undo/redo, theme, connectors and AI Chat. Search and tap — no ke
 Right-click a part or long-press on touch to open the part context menu: Duplicate, Delete,
 Material, Focus, Drop to ground, Mirror X/Z, Add joint, Hide and Lock. The touch dock
 (Select/Move/Rotate/Size/Add/Paint/Copy/Delete) stays available.
+
+### New project isolation
+
+Pressing New resets the scene, joints, selection, RIG, animations, render mode, undo history and
+last-session autosave. It also pushes an empty scene immediately to MCP and temporarily ignores
+incoming MCP scene versions, so an old AI-edited scene cannot pull itself back in.
