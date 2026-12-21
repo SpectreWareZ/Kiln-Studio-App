@@ -102,3 +102,15 @@ MCP now has 79 tools. Added studio tools include `select_parts`, `get_selection`
 selection through the scene and exposes editor undo/redo to the MCP queue.
 
 Export tools added: `export_model` and `export_rbxm` (app downloads the file to Downloads).
+
+## Blender-style controls on mobile
+
+The top bar now has a **Command Search** button, also bound to **F3 / Ctrl+K** on a hardware keyboard. It searches every KILN action: add shapes, mesh tools, render mode, export/import, view presets, undo/redo, rig editor, shortcuts and more.
+
+Desktop-style shortcuts (mobile touch controls remain unchanged):
+- `F3` / `Ctrl+K` — command search
+- `G` move, `R` rotate, `Shift+S` size
+- `X` / `Delete` delete, `Shift+D` duplicate
+- `Ctrl+Z` / `Ctrl+Shift+Z` undo / redo
+- `1` / `3` / `7` front / side / top view
+- `F` / `Home` focus selected, `H` hide, `F1` shortcut list
