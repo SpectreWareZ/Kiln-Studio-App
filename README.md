@@ -138,3 +138,9 @@ Rust migration, not yet a full rewrite.
 The Rust WASM core now also computes the mesh signature (`msig`) used by scene sync, via
 `KilnRustMsig`. Primitive geometry (`block`, `ball`, `cyl`, `wedge`, `corner`) and mesh signatures
 are Rust; the UI, Three.js renderer and remaining logic are still the existing WebView/JS.
+
+### Rust transform math
+
+The Rust WASM core now also computes `worldVerts` (Euler XYZ rotation, scale, translation) used by
+export and mesh tools, via `KilnRustWorldVerts`. It matches the JS result within floating-point
+tolerance and falls back to JS when WASM is unavailable.
