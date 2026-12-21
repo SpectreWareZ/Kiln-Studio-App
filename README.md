@@ -5,13 +5,13 @@ Public download repository for the KILN Studio Android app. The app source code 
 ## Download & install
 
 - **[Kiln-Studio.apk](Kiln-Studio.apk)**
-- Or open the [latest release](https://github.com/SpectreWareZ/Forma-Studio-App/releases/latest) and install `Kiln-Studio.apk`.
+- Or open the [latest release](https://github.com/SpectreWareZ/Kiln-Studio-App/releases/latest) and install `Kiln-Studio.apk`.
 
 APK details:
 - Package: `com.kiln.studio`
 - Version: `0.3.1` (versionCode `6`)
 - Min Android: 7.0 (API 24)
-- Signing certificate: `CN=FORMA Build`
+- Signing certificate: existing FORMA Build release key (`CN=FORMA Build`)
 
 Install: allow "Install unknown apps" for the browser/file manager if Android asks, then open the APK.
 
@@ -35,7 +35,7 @@ Android still requires the final Install tap and may ask once to allow installin
 
 ## Built-in AI Chat
 
-The app now has an AI button in the top bar and **More → AI Chat**. It chats directly with a free
+The app has an AI button in the top bar that opens a persistent glass/panel assistant. It chats directly with a free
 AI Horde endpoint by default (no API key, anonymous queue), and can execute one scene action per
 message via the in-app `run_code` API. AI Settings lets you switch to an OpenAI-compatible endpoint
 (Pollinations/OpenRouter/custom URL + key).
@@ -62,27 +62,25 @@ code and result/logs for every action.
 
 ### Free AI Horde token cap
 
-Anonymous AI Horde requests now use `max_length: 512`, the free-tier output ceiling, so the default
-no-key chat no longer fails with `403 KUDOS` for requests over 512 tokens.
+Anonymous AI Horde requests use a compact prompt and `max_length: 300` / context 512, so the default
+no-key chat stays within the free-tier kudos/context limit.
 
 ### AI panel
 
-AI Chat is no longer in the menu. Use the labeled **AI** button in the top bar to open a persistent
-non-modal side panel; it stays open while you edit the scene, remembers whether it was open, and
-focuses the input so you can type immediately.
+AI Chat is not in the menu. Use the labeled **AI** button in the top bar to open a persistent
+non-modal side panel; it stays open while you edit the scene and remembers whether it was open.
 
 ### Premium AI assistant panel
 
-The AI assistant is now a professional docked/resizable KILN AI panel: purple-to-cyan accents, model
+The AI assistant is a professional docked/resizable KILN AI panel that follows the app theme, with a model
 selector, status indicator, minimize/close, copy response, stop generation, clear conversation,
 image attachment, six quick actions, live activity and a "What AI did" action log. Complex scene changes
 show a review/preview card with Apply/Cancel before they run.
 
 ## Own MCP server endpoint
 
-Connectors now has an **Own MCP server** field. It accepts an HTTPS URL (for example a Deno Deploy
-deployment of the KILN Studio MCP server) and uses that same server for both scene relay and MCP
-tools. The live endpoint is the Cloudflare Workers deployment above.
+Connectors has an **Own MCP server** field. This build defaults to the KILN-owned Cloudflare Workers
+endpoint for both scene relay and MCP tools. The field can override it with another HTTPS server.
 
 ## Live MCP endpoint
 
