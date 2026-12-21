@@ -89,14 +89,16 @@ The app now defaults to the KILN-owned MCP server:
 - Endpoint: `https://kiln-studio-mcp.projectxz.workers.dev/?key=<key>`
 - Health: https://kiln-studio-mcp.projectxz.workers.dev/health
 - Source: https://github.com/SpectreWareZ/Kiln-Studio-MCP
-- 77 tools, Cloudflare Workers + D1
+- 79 tools, Cloudflare Workers + D1
 
 Connectors -> Own MCP server remains available for a custom endpoint.
 
 ### Selection, snapshots and editor history
 
-MCP now has 77 tools. Added studio tools include `select_parts`, `get_selection`,
+MCP now has 79 tools. Added studio tools include `select_parts`, `get_selection`,
 `clear_selection`, `get_scene_summary`, `get_part`, `find_parts`, `delete_selected`,
 `duplicate_selected`, `list_materials`, `list_animation_presets`, `list_export_formats`,
 `snapshot_scene`, `restore_snapshot`, `clear_snapshot`, `undo` and `redo`. The app syncs
 selection through the scene and exposes editor undo/redo to the MCP queue.
+
+Export tools added: `export_model` and `export_rbxm` (app downloads the file to Downloads).
