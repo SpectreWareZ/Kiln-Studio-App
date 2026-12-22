@@ -177,3 +177,8 @@ remain JS for now with fallback.
 UV smart/auto charting, cube/box charts and shelf packing now run in the Rust WASM core
 (`KilnRustUnwrapBase` also handles auto/box), with JS fallback. Planar/cylinder/sphere layouts
 match the old JS output exactly; smart/box/lightmap are valid 0..1 UV with chart metadata.
+
+### Rust OBJ export
+
+The `toObj` OBJ writer (scene export) now runs in the Rust WASM core (`KilnRustToObj`),
+with JS fallback. Primitive + mesh parts are exported with the same text format.
