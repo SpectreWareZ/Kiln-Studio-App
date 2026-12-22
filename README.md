@@ -160,3 +160,8 @@ block, ball, cylinder, wedge and corner used by the mesh engine/tools, with a JS
 
 `fixNormals` (face adjacency orientation repair + outward volume correction) is now handled by the
 Rust WASM core (`KilnRustFixNormals`) with JS fallback.
+
+### Rust boolean CSG
+
+Boolean operations (union / difference / intersect) now use the Rust WASM core backed by
+`manifold3d` (`KilnRustBoolean`), with the old JS BSP fallback. Volume checks match the old result.
