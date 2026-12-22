@@ -189,3 +189,9 @@ In Performance Mode, non-selected visible parts are merged into one vertex-color
 BufferGeometry (`__perfBatch`) and their individual meshes are hidden. Selected parts stay
 individual so the selection outline and Properties editing still work. Disabling Performance Mode
 restores individual meshes and removes the batch. This cuts WebGL draw calls for large scenes.
+
+### Rust STL import
+
+Binary and ASCII STL parsing now runs in the Rust WASM core (`MESH_IO.parseSTL` via
+`KilnRustParseSTL`), with JS fallback. Vertex welding and degenerate triangle filtering match the
+old parser.
