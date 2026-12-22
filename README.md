@@ -182,3 +182,10 @@ match the old JS output exactly; smart/box/lightmap are valid 0..1 UV with chart
 
 The `toObj` OBJ writer (scene export) now runs in the Rust WASM core (`KilnRustToObj`),
 with JS fallback. Primitive + mesh parts are exported with the same text format.
+
+### Performance mode draw-call batching
+
+In Performance Mode, non-selected visible parts are merged into one vertex-colored
+BufferGeometry (`__perfBatch`) and their individual meshes are hidden. Selected parts stay
+individual so the selection outline and Properties editing still work. Disabling Performance Mode
+restores individual meshes and removes the batch. This cuts WebGL draw calls for large scenes.
