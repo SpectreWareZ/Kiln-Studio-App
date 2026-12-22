@@ -155,3 +155,8 @@ the JS result within floating-point tolerance.
 
 The Rust WASM core now also generates the editable primitive meshes (`primMesh`) for
 block, ball, cylinder, wedge and corner used by the mesh engine/tools, with a JS fallback.
+
+### Rust mesh normal repair
+
+`fixNormals` (face adjacency orientation repair + outward volume correction) is now handled by the
+Rust WASM core (`KilnRustFixNormals`) with JS fallback.
