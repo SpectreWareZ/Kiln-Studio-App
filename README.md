@@ -165,3 +165,9 @@ Rust WASM core (`KilnRustFixNormals`) with JS fallback.
 
 Boolean operations (union / difference / intersect) now use the Rust WASM core backed by
 `manifold3d` (`KilnRustBoolean`), with the old JS BSP fallback. Volume checks match the old result.
+
+### Rust UV unwrap
+
+Planar, cylinder and sphere UV unwrap modes now run in the Rust WASM core
+(`KilnRustUnwrapBase`), matching the JS UV layout within tolerance; smart/box/lightmap
+remain JS for now with fallback.
