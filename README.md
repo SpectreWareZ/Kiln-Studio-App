@@ -150,3 +150,8 @@ tolerance and falls back to JS when WASM is unavailable.
 The Rust WASM core now evaluates rig animation keyframes (`sample`): quaternion slerp, linear/smooth/
 constant easing, and Euler XYZ conversion. It falls back to JS if WASM is unavailable and matches
 the JS result within floating-point tolerance.
+
+### Rust editable primitive meshes
+
+The Rust WASM core now also generates the editable primitive meshes (`primMesh`) for
+block, ball, cylinder, wedge and corner used by the mesh engine/tools, with a JS fallback.
