@@ -171,3 +171,9 @@ Boolean operations (union / difference / intersect) now use the Rust WASM core b
 Planar, cylinder and sphere UV unwrap modes now run in the Rust WASM core
 (`KilnRustUnwrapBase`), matching the JS UV layout within tolerance; smart/box/lightmap
 remain JS for now with fallback.
+
+### Rust UV smart/box charts
+
+UV smart/auto charting, cube/box charts and shelf packing now run in the Rust WASM core
+(`KilnRustUnwrapBase` also handles auto/box), with JS fallback. Planar/cylinder/sphere layouts
+match the old JS output exactly; smart/box/lightmap are valid 0..1 UV with chart metadata.
